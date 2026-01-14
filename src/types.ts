@@ -32,4 +32,5 @@ export interface KnowledgeBaseStats {
     topicCount: number;
     averageQuality: number;
     sourceBreakdown: { groq: number; google: number };
+
 }
